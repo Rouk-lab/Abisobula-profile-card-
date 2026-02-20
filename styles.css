@@ -1,0 +1,35 @@
+body {
+  background-color: rgb(250, 234, 234);
+  padding: auto;
+}
+
+.main-card-profile {
+  box-sizing: border-box;
+  border: 2px solid rgb(14, 13, 13);
+  width: 20%;
+  margin-left: 40%;
+  margin-right: 25%;
+  background-color: #d0ff9a;
+  border-radius: 10px;
+  padding-bottom: 10px;
+}
+.profile-img {
+  border-radius: 1000px;
+  margin-left: 30%;
+  padding-top: 10px;
+}
+.title {
+  font-size: 20px;
+  padding-left: 20%;
+}
+.discription {
+  padding-left: 20%;
+  padding-right: 20%;
+}
+.content {
+  margin-left: 40%;
+  padding-bottom: 20px;
+}
+button:hover {
+  background-color: #ffd79a;
+}
